@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medios de Transmisión</title>
+</head>
+<link rel="icon" type="image/png" href="icono.jpg">
+ <link rel="stylesheet" href="VyD.css">
+<script src="VenyDes.js"></script>
+<body>
+    <div class="container">
+        <!-- Página de Inicio -->
+        <div id="home" class="home-section">
+            <h1>Medios de Transmisión</h1>
+            <p class="subtitle">Explora las características de los medios guiados y no guiados</p>
+            
+            <div class="cards-container">
+                <div class="card" onclick="showSection('guiados')">
+                    <div class="card-icon">🔌</div>
+                    <h2>Medios Guiados</h2>
+                    <p>Transmisión a través de cables físicos como fibra óptica, coaxial y par trenzado</p>
+                </div>
+
+                <div class="card" onclick="showSection('noguiados')">
+                    <div class="card-icon">📡</div>
+                    <h2>Medios No Guiados</h2>
+                    <p>Transmisión inalámbrica mediante ondas electromagnéticas en el aire</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección Medios Guiados -->
+        <div id="guiados" class="detail-section">
+            <button class="back-button" onclick="showHome()">
+                ← Volver al Inicio
+            </button>
+
+            <div class="detail-header">
+                <div class="detail-icon">🔌</div>
+                <h2 class="detail-title">Medios Guiados</h2>
+            </div>
+
+            <div class="advantages-disadvantages">
+                <div class="section-box advantages">
+                    <h3>✓ Ventajas</h3>
+                    <ul>
+                        <li>Mayor seguridad en la transmisión de datos</li>
+                        <li>Menor interferencia electromagnética</li>
+                        <li>Velocidades de transmisión muy altas</li>
+                        <li>Conexión más estable y confiable</li>
+                        <li>Menor latencia en la comunicación</li>
+                        <li>Ancho de banda superior</li>
+                        <li>Ideal para transmisión de grandes volúmenes de datos</li>
+                    </ul>
+                </div>
+
+                <div class="section-box disadvantages">
+                    <h3>✗ Desventajas</h3>
+                    <ul>
+                        <li>Instalación más compleja y costosa</li>
+                        <li>Movilidad limitada de dispositivos</li>
+                        <li>Mantenimiento físico requerido</li>
+                        <li>Vulnerabilidad a daños físicos</li>
+                        <li>Difícil expansión de la red</li>
+                        <li>Requiere infraestructura física</li>
+                        <li>No apto para dispositivos móviles</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="types-section">
+                <h3>Tipos de Medios Guiados</h3>
+                
+                <div class="type-item">
+                    <h4>Cable de Par Trenzado</h4>
+                    <p>Formado por pares de cables entrelazados. Muy común en redes LAN y sistemas telefónicos. Económico y fácil de instalar.</p>
+                </div>
+
+                <div class="type-item">
+                    <h4>Cable Coaxial</h4>
+                    <p>Cable con conductor central rodeado de aislante y malla. Usado en televisión por cable e internet. Buena protección contra interferencias.</p>
+                </div>
+
+                <div class="type-item">
+                    <h4>Fibra Óptica</h4>
+                    <p>Transmite datos mediante pulsos de luz. Ofrece velocidades extremadamente altas y largas distancias sin pérdida de señal. La más avanzada tecnológicamente.</p>
+            
+                </div>
+                <br><br><center><img src="medios2.jpg" width="300" height="200"> </center> 
+            </div>
+        </div>
+            
+
+        <!-- Sección Medios No Guiados -->
+        <div id="noguiados" class="detail-section">
+            <button class="back-button" onclick="showHome()">
+                ← Volver al Inicio
+            </button>
+
+            <div class="detail-header">
+                <div class="detail-icon">📡</div>
+                <h2 class="detail-title">Medios No Guiados</h2>
+            </div>
+
+            <div class="advantages-disadvantages">
+                <div class="section-box advantages">
+                    <h3>✓ Ventajas</h3>
+                    <ul>
+                        <li>Movilidad total de dispositivos</li>
+                        <li>Instalación rápida y sencilla</li>
+                        <li>No requiere cableado físico</li>
+                        <li>Fácil expansión de la red</li>
+                        <li>Menor costo de instalación inicial</li>
+                        <li>Ideal para dispositivos móviles</li>
+                        <li>Flexibilidad en la ubicación de equipos</li>
+                    </ul>
+                </div>
+
+                <div class="section-box disadvantages">
+                    <h3>✗ Desventajas</h3>
+                    <ul>
+                        <li>Mayor vulnerabilidad a interferencias</li>
+                        <li>Menor seguridad (más fácil de interceptar)</li>
+                        <li>Velocidades generalmente menores</li>
+                        <li>Conexión menos estable</li>
+                        <li>Alcance limitado por obstáculos</li>
+                        <li>Mayor latencia que medios guiados</li>
+                        <li>Puede saturarse con muchos usuarios</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="types-section">
+                <h3>Tipos de Medios No Guiados</h3>
+                
+                <div class="type-item">
+                    <h4>Microondas Terrestres</h4>
+                    <p>Comunicación punto a punto entre antenas terrestres. Usado en telecomunicaciones y enlaces de larga distancia. Requiere línea de vista.</p>
+                </div>
+
+                <div class="type-item">
+                    <h4>Microondas Satelitales</h4>
+                    <p>Transmisión a través de satélites en órbita. Cobertura global, ideal para zonas remotas. Alta latencia debido a la distancia.</p>
+                </div>
+
+                <div class="type-item">
+                    <h4>Ondas de Radio</h4>
+                    <p>WiFi, Bluetooth, redes móviles (4G/5G). Tecnología omnidireccional que permite múltiples conexiones. La más versátil y utilizada.</p>
+                </div>
+
+                <div class="type-item">
+                    <h4>Infrarrojos</h4>
+                    <p>Transmisión mediante luz infrarroja. Corto alcance y requiere línea de vista directa. Usado en controles remotos y transferencia de datos entre dispositivos cercanos.</p>
+                </div>
+                 <br><br><center><img src="No guiagos.webp" width="300" height="200"> </center> 
+            </div>
+        </div>
+    </div>
+</body>
+</html>
